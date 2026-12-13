@@ -72,7 +72,7 @@ Optional: In Firestore eine TTL-Richtlinie für Collection Group `shopping_mcp_p
 4. Plugin erstellen, verbinden, beim Google-Login mit dem freigegebenen Konto anmelden und den Zugriff erlauben.
 5. Plugin im Chat auswählen. Erst lesend testen, dann gezielt schreiben.
 
-Die tatsächliche Verfügbarkeit des Menüpunkts hängt vom Konto bzw. Workspace ab. Dokumentation: https://developers.openai.com/api/docs/guides/custom-mcp-server und https://developers.openai.com/plugins/build/auth .
+Wichtig vor Aktivierung von Blaze: Die aktuelle OpenAI-Hilfe nennt Business und Enterprise/Edu als unterstützte Tarife für eigene MCP-Verbindungen mit Schreibzugriff. Für ein persönliches Plus-Konto ist diese Funktion nicht gesichert; zunächst in https://chatgpt.com/plugins prüfen, ob „Benutzerdefinierten MCP-Server hinzufügen“ überhaupt verfügbar ist. Siehe https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt . Alternativ kann der MCP-Server mit einem anderen MCP-Client oder der OpenAI API verwendet werden (API-Nutzung wird separat abgerechnet). Dokumentation: https://developers.openai.com/api/docs/guides/custom-mcp-server und https://developers.openai.com/plugins/build/auth .
 
 ## 4. Tools
 
